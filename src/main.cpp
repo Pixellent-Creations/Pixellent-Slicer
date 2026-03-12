@@ -20,9 +20,9 @@ int main(int argc, char* argv[]) {
     }
 
     Slicer slicer(model, layerHeight);
-    auto layers = slicer.slice();
+    auto result = slicer.slice();
 
-    if (!GCodeGenerator::writeGCode(output, layers)) {
+    if (!GCodeGenerator::writeGCode(output, result.layers, layerHeight, result.startZ)) {
         std::cerr << "Failed to write G-code\n";
         return 1;
     }

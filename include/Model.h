@@ -16,4 +16,6 @@ public:
     const std::vector<Triangle>& getTriangles() const { return triangles; }
 private:
     std::vector<Triangle> triangles;
+    bool parseAscii(std::istream& in);
+    bool parseBinary(std::istream& in);
 };
