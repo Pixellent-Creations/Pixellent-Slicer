@@ -1,0 +1,5 @@
+if(EXISTS "D:/pixellentslicer/Pixellent-Slicer/build3/tests/pixellent_tests[1]_tests.cmake")
+  include("D:/pixellentslicer/Pixellent-Slicer/build3/tests/pixellent_tests[1]_tests.cmake")
+else()
+  add_test(pixellent_tests_NOT_BUILT pixellent_tests_NOT_BUILT)
+endif()
